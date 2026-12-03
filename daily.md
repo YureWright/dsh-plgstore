@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-01）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-03）
 
 ## 🆕 新推出的插件
-- **dsh-thinking-levels** [链接](https://github.com/drscrewdriver/dsh-thinking-levels) — DSH host plugin: thinking-level (reasoning_effort) control for dsh — auto-adjust per tool round, with optional manual lock and per-tool timing telemetry. Its opt-in 『Third-party takeover』 drives the dsh-llm-openai-completions transport (three wire protoco
-- **deepseek-harness-peak-reminder** [链接](https://github.com/Amir-Keshtkar/deepseek-harness-peak-reminder) — DeepSeek Harness plugin: live DeepSeek API peak-hours clock, desktop notifications, token usage and cost, account balance, and RTL text.
-- **dsh-pstack** [链接](https://github.com/paipaipai666/dsh-pstack) — pstack for DeepSeek Harness: rigorous agent workflows ported from cursor/plugins.
-- **lazydsh** [链接](https://github.com/nuskey8/lazydsh) — A lazier terminal UI for DeepSeek Harness.
-- **dsh-pstack** [链接](https://github.com/l246804/dsh-pstack) — pstack for DeepSeek Harness: rigorous agent workflows ported from cursor/plugins.
-- **dsh-plugin-entry-check** [链接](https://github.com/zjukop3/dsh-vertical-kit) — Check an awesome-dsh-plugin catalog entry before submitting it: filename, name/url agreement, subpackage path, the 23 categories, a bilingual description, the icon, and the aggregation-bundle hint. Sixteen rules, no network.
-- **xiaojingyuai-dsh**  — 一只小鲸鱼AI DeepSeek Harness 插件
-- **dsh-threadlight** [链接](https://github.com/Blank-not-black/dsh-threadlight) — A DSH plugin for documenting Git projects and exploring source-linked workflows.
-- **dsh-session-delete** [链接](https://github.com/xrn1997/dsh-session-delete) — 在 DeepSeek Harness 里清理会话：可恢复的移入回收站，无恢复路径的彻底删除需二次确认
-- **dsh-life-pipline** [链接](https://github.com/Kaczev/dsh-life-pipline) — All-in-one Life Pipline installer: Life Core and seven independently switchable pipelines.
+- **dsh-harness-dev-context** [链接](https://github.com/TwinsEarth/DSH) — Model context naming the DeepSeek Harness checkout and Web GUI URL without letting either change the system prompt
+- **dsh-postapi** [链接](https://github.com/mengqi1436/dsh-postapi) — DSH plugin: API workspace (docs, debug, mock, schema, env, history, tests, import/export, flow, search) inside the official right sidebar
+- **dsh-plugin-mcp-apps** [链接](https://github.com/Vertudo/dsh-plugin-mcp-apps) — MCP-подключения: панель управления MCP-серверами (HTTP/SSE/stdio, авторизация токеном или OAuth 2.0, импорт servers.json). Форк dsh-plugin-mcp-apps с модульной локализацией: ru, en, zh.
+- **vcc-brain-deepseek** [链接](https://github.com/jwitmann/vcc-brain) — VCC Brain adapter for DeepSeek Harness.
+- **dsh-plugin-context-map** [链接](https://github.com/SSHOOTING/dsh-plugin-context-map) — DSH plugin: See what is in the current context: which sources were selected, roughly how much each costs, and a compaction preview — read-only.
+- **dsh-orchestrator-kit** [链接](https://github.com/klaus-2/dsh-orchestrator-kit) — DeepSeek Harness (dsh) plugin: Orchestrator preset with model routing, reasoning-effort, temperature overrides and subagent role settings.
+- **dsh-plugin-failure-lab** [链接](https://github.com/SSHOOTING/dsh-plugin-failure-lab) — DSH plugin: Turn a failed turn into a reproducible experiment card: compare retry parameters, a different tool or a different plan, and record what actually recovered.
+- **dsh-plugin-plan-preview** [链接](https://github.com/SSHOOTING/dsh-plugin-plan-preview) — DSH plugin: Before execution, show the planned steps, their dependencies, likely tools, estimated cost and danger points — with a confirmation gate for risky steps.
+- **dsh-plugin-regression-suite** [链接](https://github.com/SSHOOTING/dsh-plugin-regression-suite) — DSH plugin: Save a task input and acceptance criteria, then compare quality, cost and latency across model/plugin versions to see if changes helped.
+- **dsh-plugin-lifecycle** [链接](https://github.com/SSHOOTING/dsh-plugin-lifecycle) — A DSH plugin that infers whether installed plugins are still in use from observable signals, auto-disables dormant ones, and restores them instantly when needed.
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
