@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-04）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-05）
 
 ## 🆕 新推出的插件
-- **dsh-plugin-task-contract** [链接](https://github.com/SSHOOTING/dsh-plugin-task-contract) — DSH plugin: Turn one vague request into an editable 5-line contract: goal, non-goals, acceptance criteria, budget and risks — before the agent starts.
-- **dsh-plugin-tool-dryrun** [链接](https://github.com/SSHOOTING/dsh-plugin-tool-dryrun) — DSH plugin: Before a write happens, see what would change, what permission it needs and whether it is reversible. Reads are marked pass-through.
-- **dsh-plugin-skill-distiller** [链接](https://github.com/SSHOOTING/dsh-plugin-skill-distiller) — DSH plugin: Turn one successful task into a reusable skill draft: when it applies, the steps, counter-examples and a minimal test.
-- **dsh-plugin-task-console** [链接](https://github.com/SSHOOTING/dsh-plugin-task-console) — DSH plugin: A live timeline of the current task: step, spend, tool results, anomalies and next step — pause, inject, retry or terminate from one place.
-- **dsh-plugin-subagent-board** [链接](https://github.com/SSHOOTING/dsh-plugin-subagent-board) — DSH plugin: See who the subagents are, what each is doing, dependencies, spend and whether results were merged — a read-only task tree.
-- **dsh-pi** [链接](https://github.com/lanshi17/dsh-pi) — The oh-my-pi interactive terminal for DeepSeek Harness, as a DSH plugin.
-- **dsh-browser-control** [链接](https://github.com/angelky7/dsh-browser-control) — Local WebSocket bridge between dsh and the DSH Browser Control browser extension, with model-facing browser_* tools and a Settings-managed on/off switch
-- **dsh-acp-resume** [链接](https://github.com/Tureen/dsh-acp-resume) — Resumable ACP subagent backend for DeepSeek Harness: keeps a persistent chat with an external ACP agent and reconnects via session/load. Tested with kiro-cli, agy, and Codex.
-- **cs-bots** [链接](https://github.com/7358716/cs-bots) — DSH 多智能体协作平台
-- **mobile-remote** [链接](https://github.com/GamePlayer-1001/DSH-Mobile) — DSH Mobile：把 DeepSeek Harness 变成随身控制台——手机远程发消息派活、看进度、收通知、审批决策、管理会话；配套 Flutter App（Android、iPhone / iPad）
+- **dsh-harness-kit** [链接](https://github.com/site-chenwei/dsh-harness-kit) — DeepSeek Harness kit: system prompt & preset overrides, shell schema discipline, and a cross-platform shell guard for bash, pwsh, and Git Bash on Windows.
+- **dsh-no996-editor** [链接](https://github.com/NewbieCheng/dsh-no996-editor) — No996 Editor (不加班剪辑): OpenFilm-based video studio as a DSH plugin, bridged to native DSH sessions.
+- **dsh-plugin-snapshot** [链接](https://github.com/Uesccda/dsh-plugin-snapshot) — Aligned with dsh-plugin-updater 3.3.5: safety levels, risk-graded update plan, preflight, target-version compatibility (engines + peerDependencies), health gate with auto rollback, allowBuilds-aware installs, snapshot/rollback and static diagnostics.
+- **dsh-docs-deliverables-skill** [链接](https://github.com/drscrewdriver/dsh-docs-deliverables-skill) — Bundled DSH plugin-development knowledge skills: cross-version adaptation ledger (6 host lines), plugin dev contract, release/submission discipline, host architecture digests — served to agents as ctx.skills providers.
+- **lingshu-skill** [链接](https://github.com/Q2667671398/lingshu-skill) — Brain-inspired persistent memory, persona and growth system for AI coding agents. Local-only, zero-dependency Python. Requires Python 3.10+.
+- **dsh-mobile-remote** [链接](https://github.com/marktrue-ahu/dsh-mobile-remote) — DSH Mobile：把 DeepSeek Harness 变成随身控制台——手机远程发消息派活、看进度、收通知、审批决策、管理会话；配套 Flutter App（当前 Android 端，iOS 未开发）
+- **dsh-agent-control-center** [链接](https://github.com/240xu/dsh-agent-control-center) — DSH Agent Control Center: AGENTS.md editing with backups, tool inventory, sessions, real token usage, agent metadata, diagnostics and templates in one settings page.
+- **dsh-unified-router** [链接](https://github.com/KouzakiUmi/dsh-unified-router) — 统一管理国内 Agent 与九个 API 渠道；支持 MiniMax Code 账号登录、手动及自动签到，以及 M3.1-Flash、M4 模型路由。
+- **dsh-macro-memory** [链接](https://github.com/hanhan9999999999999999999/dsh-macro-memory) — 宏观记忆调控：以 meow-memory 的记忆库为主库、dsh-memory-nebula 的星图为索引，融合成一套 8 个 memory_* 统一工具 + 一段最小注入。0.8.1 起同一份库可直接给 Codex / Claude Code / Cursor 等任意 MCP agent 用——装 DSH 是体验最好的路，但不再是唯一的路。
+- **feiyu-brain** [链接](https://github.com/fangqiuci/feiyu-brain) — 一颗会变的脑子：自己会冒出念头、认软件的类、会试错；而且能离开 DSH 活。
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
