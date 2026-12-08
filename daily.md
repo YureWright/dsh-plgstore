@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-07）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-08）
 
 ## 🆕 新推出的插件
-- **dsh-telegram-bot** [链接](https://github.com/shliamb/HarnessBot) — Telegram bridge for DeepSeek Harness
-- **dsh-plugin-context-triage** [链接](https://github.com/SSHOOTING/dsh-plugin-context-triage) — DSH plugin: Read-only triage of large tool results: flags which ones are worth spilling to disk or compacting, with token size hints.
-- **dsh-plugin-bilingual-readme** [链接](https://github.com/SSHOOTING/dsh-plugin-bilingual-readme) — DSH plugin: Read-only check of README translation coverage: flags which README files lack a Chinese variant from session metadata.
-- **dsh-plugin-publish-doctor** [链接](https://github.com/SSHOOTING/dsh-plugin-publish-doctor) — DSH plugin: Read-only pre-publish health check: verifies bundle manifest, README, license and tests from session metadata, with a scored checklist.
-- **gsp-deepseek-harness** [链接](https://github.com/espressif/esp-gsp) — Native ESP-GSP project, widget and verification tools for DeepSeek Harness
-- **dsh-plugin-benchmark** [链接](https://github.com/SSHOOTING/dsh-plugin-benchmark) — DSH plugin: Read-only benchmark view: compares observed runs by token cost, error count and step count to spot regressions.
-- **dsh-sweeper** [链接](https://github.com/Dushiqi1987/dsh-sweeper) — 清理对话留下的临时文件与垃圾，释放磁盘空间；只报告，清理进回收站可恢复 (cleanup junk files conversations leave on disk, free up space)
-- **dsh-workflow-canvas** [链接](https://github.com/Wasabi2575/dsh-workflow-canvas) — A visual multi-agent workflow canvas for DeepSeek Harness — parallel subagents, conditional branching, controlled retry loops, Lead gates & zero-token run summaries in the sidebar.
-- **dsh-plugin-market-launch** [链接](https://github.com/SSHOOTING/dsh-plugin-market-launch) — DSH plugin: Read-only generator of market-submission material: summarizes plugin name, category, install command and evidence from session metadata.
-- **dsh-better-task-grapth** [链接](https://github.com/oldcitynight/dsh-better-task-grapth) — Transactional task graphs with a conversation panel for DeepSeek Harness
+- **dsh-yanfield** [链接](https://github.com/ZzimaR/dsh-yanfield) — A long-form fiction writing desk for DeepSeek Harness: manuscript, outline, story notes, and reviewable AI revisions. 在 DeepSeek Harness 里写长篇小说。
+- **dsh-content-search-ad** [链接](https://github.com/zmq6931/dsh-content-search-ad) — DeepSeek Harness (DSH) plugin: full-text search over every conversation's prose from a right sidebar tab, with a jump-to-match detail view.
+- **dsh-echo-guard** [链接](https://github.com/efef3/dsh-echo-guard) — Strips filler-word bursts out of the model-visible reasoning history — and can fold a step that loops. DSH plugin.
+- **dsh-playground** [链接](https://github.com/tjyyy3/dsh-playground) — DSH plugin for Playground challenges: browse challenges, dispatch tasks to Agents, and track submissions and scores.
+- **dsh-find-project** [链接](https://github.com/Fansal/dsh-find-project) — DSH plugin: identify the current project and find similar GitHub repositories.
+- **dsh-qwen-paint** [链接](https://github.com/yanfei0725/dsh-qwen-paint) — DSH 插件 / DeepSeek Harness：视频 / 生图 / TTS / PPT 全能 · 本机运行（QQ 交流群 454707710）。 BSL 1.1（BUSL-1.1，非 OSI 开源许可； 0.32.1 及更早仍 MIT、不追溯），2030-11-15 转 Apache-2.0。 ★ 1.2.9：修复透明素材放大静默丢 alpha（issue #5：scale2ref=bg 语法错 + catch 吞错，改 scale=rw:rh 并回报 alphaDropped、补调色板 tRNS 检
+- **dsh-bizyair** [链接](https://github.com/doombeaker/dsh-bizyair) — AIGC creation inside DeepSeek Harness: generate images, video, audio and 3D with open and closed-source models — parameter schemas, cost estimates, approval gates and a task panel.
+- **dsh-academic** [链接](https://github.com/copylee711/dsh-academic) — DeepSeek Harness 学术插件：连接本机或在线的 Zotero 文库；多源论文检索（arXiv、OpenAlex、Crossref、PubMed、知网、Google Scholar 等）、阅读开放获取全文、获取引文、核验参考文献；内置文献综述、论文精读、写作润色、模拟审稿等学术技能。
+- **dsh-oip-app-factory**  — DeepSeek Harness（DSH）插件：在会话内按蓝图生成、校验并打包 OIP 应用（只生产 + 导入，不交付）。
+- **dsh-video-studio-skill** [链接](https://github.com/znlgis/dsh-video-studio-skill) — Video Studio skill plugin for DeepSeek Harness: proposal-first, zero-template code-generated Chinese videos — run the skill's scripts in place (no copying) and keep only a film.json in your project; each brief is sampled into several distinct design candi
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
