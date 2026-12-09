@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-08）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-09）
 
 ## 🆕 新推出的插件
-- **dsh-yanfield** [链接](https://github.com/ZzimaR/dsh-yanfield) — A long-form fiction writing desk for DeepSeek Harness: manuscript, outline, story notes, and reviewable AI revisions. 在 DeepSeek Harness 里写长篇小说。
-- **dsh-content-search-ad** [链接](https://github.com/zmq6931/dsh-content-search-ad) — DeepSeek Harness (DSH) plugin: full-text search over every conversation's prose from a right sidebar tab, with a jump-to-match detail view.
-- **dsh-echo-guard** [链接](https://github.com/efef3/dsh-echo-guard) — Strips filler-word bursts out of the model-visible reasoning history — and can fold a step that loops. DSH plugin.
-- **dsh-playground** [链接](https://github.com/tjyyy3/dsh-playground) — DSH plugin for Playground challenges: browse challenges, dispatch tasks to Agents, and track submissions and scores.
-- **dsh-find-project** [链接](https://github.com/Fansal/dsh-find-project) — DSH plugin: identify the current project and find similar GitHub repositories.
-- **dsh-qwen-paint** [链接](https://github.com/yanfei0725/dsh-qwen-paint) — DSH 插件 / DeepSeek Harness：视频 / 生图 / TTS / PPT 全能 · 本机运行（QQ 交流群 454707710）。 BSL 1.1（BUSL-1.1，非 OSI 开源许可； 0.32.1 及更早仍 MIT、不追溯），2030-11-15 转 Apache-2.0。 ★ 1.2.9：修复透明素材放大静默丢 alpha（issue #5：scale2ref=bg 语法错 + catch 吞错，改 scale=rw:rh 并回报 alphaDropped、补调色板 tRNS 检
-- **dsh-bizyair** [链接](https://github.com/doombeaker/dsh-bizyair) — AIGC creation inside DeepSeek Harness: generate images, video, audio and 3D with open and closed-source models — parameter schemas, cost estimates, approval gates and a task panel.
-- **dsh-academic** [链接](https://github.com/copylee711/dsh-academic) — DeepSeek Harness 学术插件：连接本机或在线的 Zotero 文库；多源论文检索（arXiv、OpenAlex、Crossref、PubMed、知网、Google Scholar 等）、阅读开放获取全文、获取引文、核验参考文献；内置文献综述、论文精读、写作润色、模拟审稿等学术技能。
-- **dsh-oip-app-factory**  — DeepSeek Harness（DSH）插件：在会话内按蓝图生成、校验并打包 OIP 应用（只生产 + 导入，不交付）。
-- **dsh-video-studio-skill** [链接](https://github.com/znlgis/dsh-video-studio-skill) — Video Studio skill plugin for DeepSeek Harness: proposal-first, zero-template code-generated Chinese videos — run the skill's scripts in place (no copying) and keep only a film.json in your project; each brief is sampled into several distinct design candi
+- **dsh-computer-control** [链接](https://github.com/RegularsYr7/dsh-computer-control) — Let a DSH harness drive this Mac: screenshots, mouse and keyboard, app and shell launching, system info — every call returns a self-check that proves what actually happened.
+- **omagents-dsh** [链接](https://github.com/omagents/omagents) — DeepSeek Harness host integration for OmAgents
+- **dsh-plastic-memory** [链接](https://github.com/KKL08/dsh-plastic-memory) — Memory plugin with built-in governance for DeepSeek Harness
+- **dsh-agency-agents**  — Agency Agents for DSH — browse 283 upstream specialist roles, compose native Agent Teams, and keep the roster in sync with the upstream repository.
+- **dsh-dispatch** [链接](https://github.com/Of-qinhai/dsh-dispatch) — A DSH plugin for managing coding tasks across your devices.
+- **dsh-tokener-provider** [链接](https://github.com/tokener-ai/dsh-tokener-provider) — Tokener model provider for DeepSeek Harness
+- **dsh-aupdate** [链接](https://github.com/CalmSun/dsh-aupdate) — 定时检查 DSH 插件更新，串行安装、就地生效，不重启；「版本管理」页可浏览全部版本、逐版展开更新说明并一键切换或回滚；装前自动按包备份、可一键恢复与卸载，整包快照可一键备份与恢复全部已装插件的版本、cordis.patch.yml 配置与 ~/.dsh 数据文件，带健康体检与可忽略的冲突提示；支持多种调度节奏、失败抑制、装前兼容性预检；动手前留快照、忙时自动让开，装失败自动恢复，备份与记录按保留期自动清理。
+- **dsh-mole** [链接](https://github.com/tw93/Mole) — Use AI to clear tens of GB of junk, remove apps and leftovers, and make your computer feel lighter. Mole skill for DeepSeek Harness on macOS and Windows.
+- **dsh-stay-awake** [链接](https://github.com/laraveladmin-cn/dsh-stay-awake) — DeepSeek Harness plugin that keeps the machine awake only while unattended work runs, retries the turn that died with the network, and itemizes every turn's and the session's model cost (input/hit/cache write/output, peak/off-peak) from auto-updated publi
+- **dsh-metaontic-video** [链接](https://github.com/wxsimon2022/metaontic-video) — DeepSeek Harness 的 AI 视频制作助手，支持脚本与分镜审核、费用预估、分段生成、续拍和本地合并。
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
