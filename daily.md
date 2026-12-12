@@ -1,6 +1,7 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-11）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-12）
 
 ## 🆕 新推出的插件
+- **dsh-session-matrix** [链接](https://github.com/Wanqiu12345/dsh-session-matrix) — A multi-session console for DeepSeek Harness: native panes side by side, a parentSession agent graph, a peak/off-peak cost badge, context-compaction warnings, in-pane file and link preview, and a handoff protocol.
 - **dsh-auto-archive-cleaner**  — DSH 插件：定时检查已归档会话并在宽限期后彻底删除（会话目录 + 归档注册表 + 投影缓存），带 dryRun 与 24 小时后悔期。
 - **mini-dsh-plugin** [链接](https://github.com/s605840410-del/mini-dsh-plugin) — A minimal DeepSeek Harness plugin bundle for learning the DSH plugin lifecycle.
 - **dsh-todo** [链接](https://github.com/polunzh/dsh-todo) — 待办清单与番茄钟：Todoist 式的今天/即将到来/收件箱/项目视图，TickTick 式的任务番茄钟与统计；侧边栏入口、主面板页面、智能体可读写同一份任务。 Todo list and pomodoro timer for DeepSeek Harness: Todoist-style Today/Upcoming/Inbox/Project views, TickTick-style task-bound pomodoro with stats, plus an agent tool over th
@@ -10,7 +11,6 @@
 - **dsh-plugin-tutorial**  — A publishable DSH plugin tutorial with a bring-your-own-model Agent demo, runtime model selection, an opt-in tools switch, streaming, and sessions.
 - **dsh-cheso-design** [链接](https://github.com/cheso-ai-platform/dsh-cheso-design) — Turn your ideas, files, and research into stunning presentations, posters, videos, and more. Create, edit, and share with Cheso
 - **dsh-skill-apk-reverse** [链接](https://github.com/xiaotianya14/apk-reverse-skill) — Android APK reverse-engineering skill for DeepSeek Harness and DSH Go: decode, patch, repack, sign and verify APKs on a phone (proot Ubuntu) or PC.
-- **dsh-concierge** [链接](https://github.com/coldrainthreeautumnleaves/dsh-concierge) — DSH 维护中心（DeepSeek Harness maintenance centre）：插件更新与回退、插件管理、记忆与知识库、生图、性能调优、玻璃皮肤与动态壁纸。
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
