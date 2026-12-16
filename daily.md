@@ -1,15 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-14）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-16）
 
 ## 🆕 新推出的插件
-- **better-deepseek-harness** [链接](https://github.com/DDNdles/Better-DeepSeek-Harness) — All-in-one DeepSeek Harness plugin suite combining 21 dsh-* plugins with per-module toggles, fault isolation, and native UI
-- **dsh-groupchat**  — DSH 群聊插件：把已有会话作为固定角色的智能体拉进项目群，由项目经理 agent（sAgent）聚合、推进、排人、汇报。
-- **dsh-zhou** [链接](https://github.com/MeruSu/dsh-zhou) — 用周礼六官体制帮你的DSH自进化。
-- **dsh-compact-manager** [链接](https://github.com/tony92921/dsh-compact-manager) — 接管上下文压缩：手动与自动压缩均支持模型压缩和机械折页压缩。模型压缩支持备用模型兜底或直接使用备用模型；机械折页压缩速度快、不消耗 token、原始事件按原序号留在只追加的会话日志里（按 seq 可回溯），算法取自 dsh-ledger-compact。
-- **dsh-superpowers-plugin** [链接](https://github.com/rockzhang-cit/superpowers) — Superpowers for DeepSeek Harness: the obra/superpowers skills and bootstrap as a native DSH plugin.
-- **dsh-efm-integration**  — A DSH plugin bundle with coding discipline, skill routing, verification, archived Session cleanup, and sidebar-managed language servers.
-- **dsh-next-auto-update** [链接](https://github.com/lijianbin2/dsh-next-auto-update) — Left-sidebar page that updates every registry-installed DSH plugin and DSH NEXT itself when the app opens.
-- **dsh-go-imagegen** [链接](https://github.com/YOUNG-FELIX/dsh-go-imagegen) — DSH / dsh-go 图片、视频与语音面板：自动汇总宿主供应商，显式 provider/model 单次调用，失败不自动换源；原子配置写入与可恢复视频任务。
-- **dsh-multi-provider** [链接](https://github.com/Alm-Allen/dsh-multi-provider) — DSH plugin hosting 28 isolated subscription-backed provider lines behind one settings hub.
+- **dsh-usage-bar** [链接](https://github.com/HydronPlus/dsh-usage-bar) — DSH plugin: a billed-input usage bar in the session header, sidebar session title tinting, and /handoff.
+- **dsh-forge** [链接](https://github.com/Forgelab-Robotics/PhyAgentOS-DSH-Plugin) — DeepSeek Harness bundle for Forge skill management
+- **engiaxis-connector-eda** [链接](https://github.com/Cai-aa/EngiAxis-Connector) — Connect EasyEDA Pro (JLC EDA), KiCad, Keysight ADS, and planned EDA tools (Altium Designer) to AI desktop clients.
+- **engiaxis-connector-cad** [链接](https://github.com/Cai-aa/EngiAxis-Connector) — Connect SolidWorks, CATIA V5, UG / Siemens NX, Creo Parametric, AutoCAD, EPLAN, and planned CAD tools (Inventor, Fusion) to AI desktop clients.
+- **dsh-forge-pack** [链接](https://github.com/TheTouYu/dsh-forge-pack) — MetaForge (L0 meta-methodology) + GameForge (L1 zero-dependency canvas game engine & skill) packaged as one installable DSH plugin.
+- **dsh-tool-ecad-selection**  — DSH plugin for ECAD preview selection
+- **dsh-go-workbuddy** [链接](https://github.com/aploses/dsh-go-workbuddy) — WorkBuddy 积分、每日签到与登录，连同完整 provider 打包在一个自包含插件里：dsh-go 原生胶囊与面板，加上网页版设置卡，不依赖任何上游包。
+- **chat-in-dsh** [链接](https://github.com/YinkaiYu/chat-in-dsh) — 在 DeepSeek Harness 里加一个和网页版一模一样的对话面板：官方 chat-demo 界面，用 DSH 的账户凭据，不需要填 API Key。
+- **dsh-selfnote** [链接](https://github.com/xyzOvO/dsh-selfnote) — Self-narrative memory for DeepSeek Harness: the model writes notes to itself, which persist across sessions and are injected back. | 人格库：模型写给自己看的话，跨会话保留并每回合注入。
+- **dsh-plugin-litsearch** [链接](https://github.com/peijiping/dsh-plugin-litsearch) — Search free scholarly literature sources from DSH. The model can search OpenAlex, Crossref and more with native tools, while you can run the same searches in a sidebar panel and send any paper into the conversation.
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
