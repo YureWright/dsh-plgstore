@@ -1,16 +1,16 @@
 # 🛒 DSH 插件市场 · 每日日报（2026-12-16）
 
 ## 🆕 新推出的插件
-- **dsh-usage-bar** [链接](https://github.com/HydronPlus/dsh-usage-bar) — DSH plugin: a billed-input usage bar in the session header, sidebar session title tinting, and /handoff.
-- **dsh-forge** [链接](https://github.com/Forgelab-Robotics/PhyAgentOS-DSH-Plugin) — DeepSeek Harness bundle for Forge skill management
-- **engiaxis-connector-eda** [链接](https://github.com/Cai-aa/EngiAxis-Connector) — Connect EasyEDA Pro (JLC EDA), KiCad, Keysight ADS, and planned EDA tools (Altium Designer) to AI desktop clients.
-- **engiaxis-connector-cad** [链接](https://github.com/Cai-aa/EngiAxis-Connector) — Connect SolidWorks, CATIA V5, UG / Siemens NX, Creo Parametric, AutoCAD, EPLAN, and planned CAD tools (Inventor, Fusion) to AI desktop clients.
-- **dsh-forge-pack** [链接](https://github.com/TheTouYu/dsh-forge-pack) — MetaForge (L0 meta-methodology) + GameForge (L1 zero-dependency canvas game engine & skill) packaged as one installable DSH plugin.
-- **dsh-tool-ecad-selection**  — DSH plugin for ECAD preview selection
-- **dsh-go-workbuddy** [链接](https://github.com/aploses/dsh-go-workbuddy) — WorkBuddy 积分、每日签到与登录，连同完整 provider 打包在一个自包含插件里：dsh-go 原生胶囊与面板，加上网页版设置卡，不依赖任何上游包。
-- **chat-in-dsh** [链接](https://github.com/YinkaiYu/chat-in-dsh) — 在 DeepSeek Harness 里加一个和网页版一模一样的对话面板：官方 chat-demo 界面，用 DSH 的账户凭据，不需要填 API Key。
-- **dsh-selfnote** [链接](https://github.com/xyzOvO/dsh-selfnote) — Self-narrative memory for DeepSeek Harness: the model writes notes to itself, which persist across sessions and are injected back. | 人格库：模型写给自己看的话，跨会话保留并每回合注入。
-- **dsh-plugin-litsearch** [链接](https://github.com/peijiping/dsh-plugin-litsearch) — Search free scholarly literature sources from DSH. The model can search OpenAlex, Crossref and more with native tools, while you can run the same searches in a sidebar panel and send any paper into the conversation.
+- **jf-dsh-harness-analytics-tool**  — Natural-language game data analytics tools for DeepSeek Harness, backed by centralserver and gamenexus/data-report-center.
+- **dsh-plugin-folder-search** [链接](https://github.com/yang726turbo/dsh-plugin-folder-search) — DSH plugin (DeepSeek Harness): find text inside a folder from the workspace file tree — content search with packaged ripgrep, matches grouped by file with line numbers and jump-to-line.
+- **dsh-timing** [链接](https://github.com/MacOs217/dsh-timing) — DeepSeek Harness (dsh) plugin for rhythm-game BPM, offset, variable tempo, subdivision/NPS/stop gimmick detection, and offline interactive HTML workbench generation.
+- **dsh-dynamic-context** [链接](https://github.com/oldcitynight/dsh-dynamic-context) — Task-scoped direct model execution, native tools and durable context checkpoints for DeepSeek Harness
+- **dsh-pre-work** [链接](https://github.com/yujh129/dsh-pre-work) — A DSH plugin that selectively and automatically polishes requests before DSH starts working.
+- **dsh-superagent-dingtalk** [链接](https://github.com/chenkai2/dsh-superagent-dingtalk) — DingTalk source for dsh-superagent: reads configured groups through the official dws CLI, receives messages addressed to an application robot over Stream, and replies as a bot.
+- **dsh-aurorix-agentbook** [链接](https://github.com/Sharl210/dsh-aurorix-agentbook) — Aurorix 记忆库：按需召回、可选预演、永久删除，支持 DSH Go 与 Harness Web 双端浏览和编辑。
+- **dsh-dl-server** [链接](https://github.com/Jestions-dev/dsh-download-server) — DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.
+- **deepclear-ui** [链接](https://github.com/KUN-NNN/deepclear-ui) — DeepClear UI — a quiet dot-matrix theme for reading, coding and working in dsh.
+- **dsh-local-history** [链接](https://github.com/DIONG39/dsh-local-history) — Import DeepSeek chat exports into regular local DSH Go conversations.
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
