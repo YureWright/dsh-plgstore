@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-16）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-17）
 
 ## 🆕 新推出的插件
-- **jf-dsh-harness-analytics-tool**  — Natural-language game data analytics tools for DeepSeek Harness, backed by centralserver and gamenexus/data-report-center.
-- **dsh-plugin-folder-search** [链接](https://github.com/yang726turbo/dsh-plugin-folder-search) — DSH plugin (DeepSeek Harness): find text inside a folder from the workspace file tree — content search with packaged ripgrep, matches grouped by file with line numbers and jump-to-line.
-- **dsh-timing** [链接](https://github.com/MacOs217/dsh-timing) — DeepSeek Harness (dsh) plugin for rhythm-game BPM, offset, variable tempo, subdivision/NPS/stop gimmick detection, and offline interactive HTML workbench generation.
-- **dsh-dynamic-context** [链接](https://github.com/oldcitynight/dsh-dynamic-context) — Task-scoped direct model execution, native tools and durable context checkpoints for DeepSeek Harness
-- **dsh-pre-work** [链接](https://github.com/yujh129/dsh-pre-work) — A DSH plugin that selectively and automatically polishes requests before DSH starts working.
-- **dsh-superagent-dingtalk** [链接](https://github.com/chenkai2/dsh-superagent-dingtalk) — DingTalk source for dsh-superagent: reads configured groups through the official dws CLI, receives messages addressed to an application robot over Stream, and replies as a bot.
-- **dsh-aurorix-agentbook** [链接](https://github.com/Sharl210/dsh-aurorix-agentbook) — Aurorix 记忆库：按需召回、可选预演、永久删除，支持 DSH Go 与 Harness Web 双端浏览和编辑。
-- **dsh-dl-server** [链接](https://github.com/Jestions-dev/dsh-download-server) — DLS — DSH Download Server: a global, session-aware, persistent download queue for DeepSeek Harness.
-- **deepclear-ui** [链接](https://github.com/KUN-NNN/deepclear-ui) — DeepClear UI — a quiet dot-matrix theme for reading, coding and working in dsh.
-- **dsh-local-history** [链接](https://github.com/DIONG39/dsh-local-history) — Import DeepSeek chat exports into regular local DSH Go conversations.
+- **agent-kit**  — Agent Kit Bundle for DeepSeek Harness
+- **owner-console** [链接](https://github.com/22-ai-00/dsh-ray) — A DeepSeek Harness plugin for Owner Console.
+- **dsh-imi** [链接](https://github.com/atomic-kernel/dsh-imi) — Instant Messaging Interface for DeepSeek Harness
+- **assistant-deepseek-budget** [链接](https://github.com/22-ai-00/dsh-ray) — A DeepSeek Harness plugin for Assistant Deepseek Budget.
+- **dsh-ppt-master-wrapper** [链接](https://github.com/SAXEM1997/dsh-ppt-master-wrapper) — DeepSeek Harness plugin wrapping the upstream ppt-master skill set: byte-for-byte vendored skills, zero runtime dependencies, optional venv isolation and a Plugins-page configuration card.
+- **dsh-plugin-obsidian** [链接](https://github.com/Tiankeng12279/dsh-plugin-obsidian) — DSH plugin for Obsidian vaults: frontmatter-aware search, wikilink graph, backlinks, note read/write, index generation, right-panel tree, drag-to-reference, and GitHub sync.
+- **dsh-cc-studio** [链接](https://github.com/xia-sc/dsh-cc-studio) — CCv3 角色卡工坊：融合工坊 + CC 模式 + JSON/PNG/CHARX + 中英双语（跟随全局）
+- **dsh-images** [链接](https://github.com/kadaliao/dsh-images) — Ask for a picture and get one: a generate_image tool for the conversation model, backed by your provider's image model; an Images panel with a gallery of everything it drew; and recipes — tested prompt templates, built in, your own, or from the community 
+- **dsh-layers-hippocampus** [链接](https://github.com/382quaii/dsh-Layers-Hippocampus) — Layered long-term memory for DeepSeek Harness: append-only event log, rebuildable tag index, day diaries, independent semantic layer, L2.5 trend quarantine, offline knowledge graph and a Web UI panel.
+- **dsh-go-money-meter** [链接](https://github.com/FL1213/dsh-go-money-meter) — DeepSeek balance, current token prices and estimated spend for the dsh-go app — money only, no token statistics.
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
