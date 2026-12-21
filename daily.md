@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-20）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-21）
 
 ## 🆕 新推出的插件
-- **dsh-plugin-release-skill** [链接](https://github.com/yichen-x32/dsh-plugin-release-skill) — Publish a DSH plugin end to end as an installable skill: preflight, npm publish, GitHub Release and community market PRs, registered on ctx.skills by this bundle.
-- **dsh-edge-office** [链接](https://github.com/drscrewdriver/dsh-edge-office) — DSH edge office — editable Univer sidebar fork of dsh-univer-office (DreamNum), released in fine-grained milestones from 0.0.0.
-- **dsh-cheso-translate** [链接](https://github.com/cheso-ai-platform/dsh-cheso-translate) — Cheso File Translator supports research papers, PDFs, images, HTML, Markdown, and other formats.
-- **dsh-media-gen** [链接](https://github.com/EmberwingAviation/dsh-media-gen) — DSH 生图+生视频整合插件：统一多供应商目录（OpenAI 兼容 images/chat 网关、DashScope 通义万相、火山 Seedance、Google Veo、Sora 风格 /v1/videos 异步任务含 input_reference 图生视频），提供 image_generate / generate_video / animate_image 工具，对话内联显示、图片与视频画廊、统一设置面板。Fork 合并自 dsh-image-generation 与 dsh-video-gen
-- **dsh-bnnqqbot** [链接](https://github.com/Bnnforce/bnnqqbot) — bnnqqbot — 以官方 dsh-qqbot 为地基的 QQ 机器人框架（模块化 + 记忆 + 玩法 + 面板）
-- **dsh-video-gen** [链接](https://github.com/Yang-wudi/dsh-video-gen) — Bring text-to-video and image-to-video generation to DeepSeek Harness — DashScope Wanx, Volcengine/Doubao Seedance, Google Veo, OpenAI Sora & compatible relays.
-- **dsh-llm-gateway-compat** [链接](https://github.com/snowshadow/dsh-llm-gateway-compat) — OpenAI-compatible gateway adapter and dialect fixes for DeepSeek Harness
-- **dsh-client-ui-skin-orca-link** [链接](https://github.com/Small-tailqwq/dsh-deep-whale) — A cool little black-whale operator, square corners throughout and icons redrawn in straight lines; functional by day, soothing by night.
-- **dsh-client-ui-skin-maid-atelier** [链接](https://github.com/Small-tailqwq/dsh-deep-whale) — Two whale maids, navy lace and a chibi sidebar turn DSH into a maid atelier.
-- **dsh-client-ui-skin-deep-whale-manager** [链接](https://github.com/Small-tailqwq/dsh-deep-whale) — Switch between installed skins and tune each skin's own options. Find it under Settings → Skins.
+- **dsh-vibe-study** [链接](https://github.com/Arata08/dsh-vibe-study) — Vibe Study，DeepSeek Harness 的一款氛围学习插件
+- **dsh-plugin-deposon** [链接](https://github.com/zeroandcat/dsh-plugin-deposon) — Deposon habit-probe experiment harness as a DeepSeek Harness (dsh) plugin: pre-registered gates, frozen blind faces, recompute tooling, a living-water habit ledger with a thermodynamic (self-settling, phantom-limb) layer, and a one-shot quickcheck entry (
+- **dsh-voice-web** [链接](https://github.com/slchy/dsh-pet-wearable) — Web compatibility for the dsh pet voice stack: WebSocket bridge plus browser capture and playback, reusing the voice stack from dsh-pet-wearable.
+- **dsh-federation**  — Self-contained DSH plugin: federation dispatch, messaging and file transfer across DSH servers
+- **dsh-kylin-toon**  — KToon 创作台：为 DSH / 麒麟引擎提供小说、短剧漫剧、互动游戏与视频解说四个本地文件工作台；自带网关配置与媒体生成、可扩展短剧技能包、镜头编译与执行台账、角色卡与字幕、3D 白模预演。
+- **dsh-inkmap** [链接](https://github.com/gifts1912/markdown-mindmap-inkmap) — Markdown Mindmap · Inkmap (Markdown 思维导图 · Inkmap): Markdown思维导图与Mermaid流程图，把AI长篇Markdown转成双向可编辑脑图、逻辑结构图与大纲（Markmap alternative），画布原位改表格和流程图、剪贴板贴图存.assets/，9种布局本机运行。
+- **dsh-plugin-meeting-assistant** [链接](https://github.com/vianvio/dsh-plugin-meeting-assistant) — DSH 会议助手：本机麦克风采集与 DashScope 流式转写、会前准备、会中发言建议与会后记录。独立插件，不依赖 Agent Mesh 或任何平台连接。
+- **dsh-q-image-studio** [链接](https://github.com/u-cha/dsh-q-image-studio) — Q Image Studio — Qwen image generation and editing for DeepSeek Harness: provider profiles, keys in the DSH vault, and a gallery in the Web UI
+- **dsh-image-dashscope** [链接](https://github.com/mackwan84/dsh-ui-mockup) — 阿里云百炼图像生成 Provider：qwen-image 3.0 与 Wan 2.7 系列的文生图、参考图 I2I 和异步任务调用
+- **dsh-code-complete** [链接](https://github.com/dearbld/dsh-code-complete) — DSH code completion plugin (FIM, agent-autonomous; multi-channel: DeepSeek official FIM / DashScope qwen-coder-turbo / SiliconFlow; zero runtime deps)
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
