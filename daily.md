@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-21）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-22）
 
 ## 🆕 新推出的插件
-- **dsh-vibe-study** [链接](https://github.com/Arata08/dsh-vibe-study) — Vibe Study，DeepSeek Harness 的一款氛围学习插件
-- **dsh-plugin-deposon** [链接](https://github.com/zeroandcat/dsh-plugin-deposon) — Deposon habit-probe experiment harness as a DeepSeek Harness (dsh) plugin: pre-registered gates, frozen blind faces, recompute tooling, a living-water habit ledger with a thermodynamic (self-settling, phantom-limb) layer, and a one-shot quickcheck entry (
-- **dsh-voice-web** [链接](https://github.com/slchy/dsh-pet-wearable) — Web compatibility for the dsh pet voice stack: WebSocket bridge plus browser capture and playback, reusing the voice stack from dsh-pet-wearable.
-- **dsh-federation**  — Self-contained DSH plugin: federation dispatch, messaging and file transfer across DSH servers
-- **dsh-kylin-toon**  — KToon 创作台：为 DSH / 麒麟引擎提供小说、短剧漫剧、互动游戏与视频解说四个本地文件工作台；自带网关配置与媒体生成、可扩展短剧技能包、镜头编译与执行台账、角色卡与字幕、3D 白模预演。
-- **dsh-inkmap** [链接](https://github.com/gifts1912/markdown-mindmap-inkmap) — Markdown Mindmap · Inkmap (Markdown 思维导图 · Inkmap): Markdown思维导图与Mermaid流程图，把AI长篇Markdown转成双向可编辑脑图、逻辑结构图与大纲（Markmap alternative），画布原位改表格和流程图、剪贴板贴图存.assets/，9种布局本机运行。
-- **dsh-plugin-meeting-assistant** [链接](https://github.com/vianvio/dsh-plugin-meeting-assistant) — DSH 会议助手：本机麦克风采集与 DashScope 流式转写、会前准备、会中发言建议与会后记录。独立插件，不依赖 Agent Mesh 或任何平台连接。
-- **dsh-q-image-studio** [链接](https://github.com/u-cha/dsh-q-image-studio) — Q Image Studio — Qwen image generation and editing for DeepSeek Harness: provider profiles, keys in the DSH vault, and a gallery in the Web UI
-- **dsh-image-dashscope** [链接](https://github.com/mackwan84/dsh-ui-mockup) — 阿里云百炼图像生成 Provider：qwen-image 3.0 与 Wan 2.7 系列的文生图、参考图 I2I 和异步任务调用
-- **dsh-code-complete** [链接](https://github.com/dearbld/dsh-code-complete) — DSH code completion plugin (FIM, agent-autonomous; multi-channel: DeepSeek official FIM / DashScope qwen-coder-turbo / SiliconFlow; zero runtime deps)
+- **dsh-plugin-starter** [链接](https://github.com/Jiyr0119/dsh-plugin-starter) — DeepSeek Harness 原生插件起步模板：Host Config + 一元/流式两个 Typert Remote 方法 + 右侧栏「起步模板」标签页，构建/测试/发布脚手架齐备 | Native DSH plugin starter: Host Config, a unary and a streaming Typert Remote method, a right-sidebar Starter tab, with build, test and release scaffolding.
+- **dsh-plugin-file-find** [链接](https://github.com/yang726turbo/dsh-plugin-file-find) — DSH plugin (DeepSeek Harness): press Cmd/Ctrl+F while a right-Sidebar document preview has focus to find text in the open file, with match-case and whole-word options and highlighted hits.
+- **dsh-agnes-studio** [链接](https://github.com/zmm863-commits/dsh-agnes-studio) — 🎬 泡泡猫的影视工具 — DSH 面板里的生图、生视频、短剧、口播、封面与提示词创作工作站，使用你已在 DSH 配好的各厂商 API Key。v1.4.0（第三轮调研 43 条）：数据根迁出 /tmp（$DSH_PROFILE_DIR/agnes-studio 或 $DSH_HOME/agnes-studio）、常驻 7 入口 +「更多」浮层、首用 Key 引导、更新提示区分重启、长任务完成提醒、视频任务刷新后继续查询不重新提交；混音总线/BGM、MiniMax Speech 2.8 + Edge TT
+- **dsh-docs-index** [链接](https://github.com/dearbld/dsh-docs-index) — DSH workspace document semantic index & search (DashScope text-embedding-v4, chunk-level recall, pure-file storage, incremental & resumable; tools: docs_find / docs_map / docs_reindex; zero runtime deps)
+- **dsh-fishpal** [链接](https://github.com/xinze404/dsh-fishpal) — 给你的 DSH 虚拟鱼找个朋友 — 跨机器端到端加密，互递漂流瓶、还会来串门。支持多好友、实时在线状态、会话线程。不是人类聊天工具。
+- **dsh-session-tools** [链接](https://github.com/LaoYueHanNi/dsh-session-tools) — DSH plugin: list visible Sessions, hand one message to another Session, and move separate work into a new Session
+- **dsh-listener** [链接](https://github.com/gone1724/dsh-listener) — DeepSeek Harness 云端语音输入插件，支持快捷键录音、阿里云百炼实时识别，并将文字追加到当前会话草稿。
+- **dsh-imagegeneration** [链接](https://github.com/ninjasle/dsh-imagegen) — DeepSeek Harness 插件：文生图（DashScope Qwen-Image / OpenAI 兼容端点），输入框按钮 + 设置页可改接口地址、模型名、API Key
+- **dsh-key-sm-pool**  — 通用多 Provider Key 轮换池（不内置 Provider，全部由用户自行添加，支持任意 OpenAI 兼容上游）— 遇 429 限流自动切换下一把 Key。
+- **dsh-whale-pod** [链接](https://github.com/tigaly/dsh-agy-swarm) — Whale Pod named parallel workers, public mentions and independent verification for DeepSeek Harness.
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
