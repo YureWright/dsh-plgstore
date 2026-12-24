@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-23）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-24）
 
 ## 🆕 新推出的插件
-- **dsh-connector-hub** [链接](https://github.com/Looori/dsh-connector-hub) — Community connector hub for DeepSeek Harness; not an official DeepSeek product.
-- **dsh-agent-school-analyzer**  — Standalone Apollo school data Analyzer Agent SDK runtime for DeepSeek Harness
-- **dsh-harness-checkup** [链接](https://github.com/qinmanjiang1/harness-checkup) — Ultra-lean DeepSeek Harness (DSH) plugin for Harness Checkup — 0-token resident context tax audit, 3-tier plugin triage, functional overlap detection, anonymous SVG cards, and local 127.0.0.1 visual dashboard.
-- **dsh-web-voice-input** [链接](https://github.com/hjcnx/dsh-web-voice-input) — Voice input for the DeepSeek Harness (DSH) Web GUI: a microphone button in the chat composer that records audio, transcribes it through an OpenAI-compatible Whisper API (Groq / OpenAI / SiliconFlow), and inserts the recognized text into the input box.
-- **seminar-copilot-dsh-plugin** [链接](https://github.com/wsqstar/seminar-copilot) — DeepSeek Harness Web GUI plugin for Seminar Copilot: one-click local seminar recording, ASR backend settings (local MLX Whisper / Aliyun Bailian), auto-start of the dev stack.
-- **dsh-mcp-extras** [链接](https://github.com/PerryLink/dsh-mcp-extras) — DSH plugin: MCP prompt templates and resource subscriptions over an independent MCP client connection.
-- **dsh-quota-float** [链接](https://github.com/liuliuhuhushui/dsh-quota-float) — Floating usage & balance widget for DeepSeek Harness — follows each conversation's selected model (Kimi / DeepSeek / Volc Ark / DashScope)
-- **dsh-plugin-starter** [链接](https://github.com/Jiyr0119/dsh-plugin-starter) — DeepSeek Harness 原生插件起步模板：Host Config + 一元/流式两个 Typert Remote 方法 + 右侧栏「起步模板」标签页，构建/测试/发布脚手架齐备 | Native DSH plugin starter: Host Config, a unary and a streaming Typert Remote method, a right-sidebar Starter tab, with build, test and release scaffolding.
-- **dsh-plugin-file-find** [链接](https://github.com/yang726turbo/dsh-plugin-file-find) — DSH plugin (DeepSeek Harness): press Cmd/Ctrl+F while a right-Sidebar document preview has focus to find text in the open file, with match-case and whole-word options and highlighted hits.
-- **dsh-agnes-studio** [链接](https://github.com/zmm863-commits/dsh-agnes-studio) — 🎬 泡泡猫的影视工具 — DSH 面板里的生图、生视频、短剧、口播、封面与提示词创作工作站，使用你已在 DSH 配好的各厂商 API Key。v1.4.0（第三轮调研 43 条）：数据根迁出 /tmp（$DSH_PROFILE_DIR/agnes-studio 或 $DSH_HOME/agnes-studio）、常驻 7 入口 +「更多」浮层、首用 Key 引导、更新提示区分重启、长任务完成提醒、视频任务刷新后继续查询不重新提交；混音总线/BGM、MiniMax Speech 2.8 + Edge TT
+- **dsh-harness-dev-context**  — Model context naming the DeepSeek Harness checkout and Web GUI URL without letting either change the system prompt
+- **dsh-plugin-capability-panel** [链接](https://github.com/HelloQingTao/dsh-plugin-capability-panel) — dsh plugin: browse and manage project-level and global capabilities (skills, MCP servers, …) from the web GUI
+- **dsh-plugin-agent-bridge** [链接](https://github.com/codez-yydd/dsh-plugin-agent-bridge) — dsh-plugin-agent-bridge · 从 Codex 和 Claude Desktop 的 Code 模式向 DSH 桌面会话派发任务
+- **dsh-workspace-superagent** [链接](https://github.com/yakumioto/dsh-workspace-superagent) — DeepSeek Harness (DSH) plugin that turns WeChat and DingTalk messages or repository issues into pull requests for you to review.
+- **dsh-taihow**  — TaiHow translation tools for DeepSeek Harness
+- **dsh-plugin-looppilot** [链接](https://github.com/tutict/dsh-plugin-looppilot) — DeepSeek Harness (dsh) plugin for LoopPilot: bundled execution-control Skill (77 pure-runtime files) plus optional Cordis runtime verification and safety guards.
+- **dsh-agent-connect** [链接](https://github.com/slax-lab/agento) — Run Codex, Kimi Code and other agents in DeepSeek Harness. Choose a project and model, then continue the conversation on your paired phone.
+- **dsh-artifacts** [链接](https://github.com/lucagiftzek/dsh-artifacts) — DSH web plugin: artifacts for the web GUI: sidebar tab with versions/diff/pick-and-ask, Markdown-to-page server, two-way chat bridge, local library shelf, media and file artifacts with viewers and direct downloads, media generation, an agent CLI, a templa
+- **dsh-plugin-suite** [链接](https://github.com/ShoWin2333/dsh-plugin-suite) — Five independent features in one native DSH plugin.
+- **dsh-imgdraw** [链接](https://github.com/NinjaSln-labs/dsh-imgdraw) — Text-to-image for DeepSeek Harness: a `draw_image` model tool, an input-bar 生图 button with a prompt popup (async generation, 4-grid results, download / keep / delete), an /imgdraw image route, and persisted history. Backends: DashScope wan2.7-image (free 
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
