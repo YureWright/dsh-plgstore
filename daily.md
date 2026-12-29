@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-28）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-29）
 
 ## 🆕 新推出的插件
-- **dsh-notices** [链接](https://github.com/mono-kit/dsh-enhancements) — Notice centers and instance/order management, plus reusable DSH plugin release-warning and update notice policies.
-- **avenor-dsh** [链接](https://github.com/sdougbrown/avenor) — Avenor delegation for DeepSeek Harness
-- **dsh-scidata-plugin** [链接](https://github.com/wwweeerrr123/scidata-pipeline) — Read-only SciData-Pipeline DSH plugin: video-only embedded dashboard, floating audit window with confirm-gated cleaning rules, quality gates and live audit. Never edits data. Python 1.0.4.
-- **dsh-go-browse-use** [链接](https://github.com/YOUNG-FELIX/dsh-go-browse-use) — 在 dsh-go 引擎里跑 browser-bridge 服务，并注册 `browser` 工具：读页面、抓链接、截图、点按钮。Firefox 与支持扩展的 Chromium 系浏览器都可用。
-- **dsh-mcp-anywhere** [链接](https://github.com/a1417091141/dsh-mcp-anywhere) — DSH plugin + MCP gateway: let any MCP client remotely control this Windows PC — files, shell, desktop, browser (63 tools)
-- **dsh-primer** [链接](https://github.com/PerryLink/dsh-primer) — DSH plugin development as an on-demand agent skill: official docs mirror, version-compatibility matrix, migration seams, measured pitfalls, plus a scaffolder, checker and pack verifier CLI.
-- **dsh-invest** [链接](https://github.com/LinXueyuanStdio/dsh-invest) — DSH 插件:在官方右侧栏提供「dsh-invest」投资全生命周期工作台(发现·研究·交易) | DSH plugin: an investment life-cycle workbench in the official right sidebar.
-- **dsh-skywing** [链接](https://github.com/LarryEHC/dsh-skywing) — Real-time voice front-end and experimental desktop-control plugin for DeepSeek Harness (DSH): streaming DashScope / Gemini Live ASR, main-brain staff, Xiaomi MiMo narration, full activity logs, and experimental DeskDive / dual-monitor desktop control.
-- **dsh-agent-quota** [链接](https://github.com/fuleiwww-ctrl/dsh-agent-quota) — Standalone multi-agent resource and balance monitor dock for DeepSeek Harness (Codex, Antigravity Gemini/Claude, GLM, OpenRouter, Kimi/Moonshot, Grok/xAI, Qwen/DashScope, OpenCode Go subscription/Zen API, and built-in DeepSeek balance/usage/peak-valley pr
-- **dsh-files-workbench** [链接](https://github.com/laraveladmin-cn/dsh-files-workbench) — DSH right-sidebar “Workspace Files” workbench: one header icon opens a menu to pin the tree, switch between new-tab and in-place preview, show hidden files/folders, open preview switches, close right-sidebar tabs across sessions or the current pane, and o
+- **dsh-plugin-publisher** [链接](https://github.com/2308087369/dsh-plugin-publisher) — Visual DSH plugin release console: npm registry probing, semver bump with changelog, npm pack verification, staged publish with 2FA approval, and npm token storage in DSH credentials.
+- **kidpilot-dsh** [链接](https://github.com/v587d/kidpilot) — KidPilot plugin for the DeepSeek Harness.
+- **dsh-harness-evo** [链接](https://github.com/jipika/dsh-harness-evo) — Friction-gated, cache-safe Harness² self-improvement plugin for DeepSeek Harness: dual-track INV/DOM reflection, redacted trajectories, blind anonymized Propose–Probe–Compose with 4-state attribution, and domain-scoped experience routing.
+- **dsh-serverchan-max-notify** [链接](https://github.com/renqiancheng/dsh-serverchan-max-notify) — DeepSeek Harness (DSH) plugin: ServerChan Max (Server酱 Max) notifications for turn completion, model errors (rate limit / auth / network), and pending user confirmations
+- **dsh-codinput** [链接](https://github.com/0x2fovo/DSH-Codinput) — 把聊天输入框换成 CodeMirror 6 编辑器面板，支持普通 / 悬浮 / 侧栏三态、3D 悬浮与实时 Markdown 分屏预览。
+- **dsh-conversation-sync** [链接](https://github.com/sheenisme/dsh-conversation-sync) — Import conversations into DSH from Claude Code, Codex CLI, WorkBuddy, TRAE, Antigravity, OpenCode, generic JSONL and DeepSeek exports — and keep them in sync both ways, over SSH too.
+- **dsh-simpfun-helper** [链接](https://github.com/shenbimicro233/dsh-simpfun-helper) — Unofficial DeepSeek Harness (DSH) plugin for the SimpFun (simpfun.cn) server hosting platform: instance management, SFTP file operations, and community docs search.
+- **dsh-shenji**  — 专为“造神计划”打造的自动进化记忆系统，神迹记忆系统：5折国产大模型，各大 agent 插件跟随帐号一键配置，本地记忆库，记忆可持续积累进化，接入远程知识库（按需获取），越用越全。越用越聪明，共享知识技能库，本地技能 / 隐私请自行备份保管。
+- **dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall** [链接](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff) — AI Notes & To-Do for Focus · NoteHandoff: you jot it down; AI sorts it and gets it done. Catch ideas & to-dos mid-task, ask notes with cited sources, distill long AI chat conclusions into clean editable docs in one sentence, and hand to-dos to DeepSeek, C
+- **dsh-thesis-format-word-template-thesisfit** [链接](https://github.com/gifts1912/thesis-format-word-template-thesisfit) — Thesis format and Word template fitting: fit a thesis or dissertation (.docx) to your school Word template, auto-build table of contents, section page numbers, headers, captions and GB/T 7714 bibliography locally.
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
