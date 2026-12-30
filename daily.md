@@ -1,16 +1,16 @@
-# 🛒 DSH 插件市场 · 每日日报（2026-12-29）
+# 🛒 DSH 插件市场 · 每日日报（2026-12-30）
 
 ## 🆕 新推出的插件
-- **dsh-plugin-publisher** [链接](https://github.com/2308087369/dsh-plugin-publisher) — Visual DSH plugin release console: npm registry probing, semver bump with changelog, npm pack verification, staged publish with 2FA approval, and npm token storage in DSH credentials.
-- **kidpilot-dsh** [链接](https://github.com/v587d/kidpilot) — KidPilot plugin for the DeepSeek Harness.
-- **dsh-harness-evo** [链接](https://github.com/jipika/dsh-harness-evo) — Friction-gated, cache-safe Harness² self-improvement plugin for DeepSeek Harness: dual-track INV/DOM reflection, redacted trajectories, blind anonymized Propose–Probe–Compose with 4-state attribution, and domain-scoped experience routing.
-- **dsh-serverchan-max-notify** [链接](https://github.com/renqiancheng/dsh-serverchan-max-notify) — DeepSeek Harness (DSH) plugin: ServerChan Max (Server酱 Max) notifications for turn completion, model errors (rate limit / auth / network), and pending user confirmations
-- **dsh-codinput** [链接](https://github.com/0x2fovo/DSH-Codinput) — 把聊天输入框换成 CodeMirror 6 编辑器面板，支持普通 / 悬浮 / 侧栏三态、3D 悬浮与实时 Markdown 分屏预览。
-- **dsh-conversation-sync** [链接](https://github.com/sheenisme/dsh-conversation-sync) — Import conversations into DSH from Claude Code, Codex CLI, WorkBuddy, TRAE, Antigravity, OpenCode, generic JSONL and DeepSeek exports — and keep them in sync both ways, over SSH too.
-- **dsh-simpfun-helper** [链接](https://github.com/shenbimicro233/dsh-simpfun-helper) — Unofficial DeepSeek Harness (DSH) plugin for the SimpFun (simpfun.cn) server hosting platform: instance management, SFTP file operations, and community docs search.
-- **dsh-shenji**  — 专为“造神计划”打造的自动进化记忆系统，神迹记忆系统：5折国产大模型，各大 agent 插件跟随帐号一键配置，本地记忆库，记忆可持续积累进化，接入远程知识库（按需获取），越用越全。越用越聪明，共享知识技能库，本地技能 / 隐私请自行备份保管。
-- **dsh-ai-notes-memo-note-taking-quick-capture-memory-second-brain-timeline-noterecall** [链接](https://github.com/gifts1912/ai-notes-memo-todo-agent-task-manager-notehandoff) — AI Notes & To-Do for Focus · NoteHandoff: you jot it down; AI sorts it and gets it done. Catch ideas & to-dos mid-task, ask notes with cited sources, distill long AI chat conclusions into clean editable docs in one sentence, and hand to-dos to DeepSeek, C
-- **dsh-thesis-format-word-template-thesisfit** [链接](https://github.com/gifts1912/thesis-format-word-template-thesisfit) — Thesis format and Word template fitting: fit a thesis or dissertation (.docx) to your school Word template, auto-build table of contents, section page numbers, headers, captions and GB/T 7714 bibliography locally.
+- **dsh-finance** [链接](https://github.com/Hithink-Tech-Org/Financial-API) — Hithink Finance workbench, pages and charts for DeepSeek Harness
+- **dsh-atlas** [链接](https://github.com/miorin-chan/dsh-atlas) — DeepSeek Harness Atlas, a guide to the modular improvement plan for DeepSeek Harness.
+- **dsh-ds-kanban** [链接](https://github.com/Stijnus/dsh-ds-kanban) — Live Kanban operations board for DeepSeek Harness Web
+- **dsh** [链接](https://github.com/EverMind-AI/EverMe) — Native EverMe lifecycle hooks for DeepSeek Harness.
+- **dsh-ide-code** [链接](https://github.com/learnerssl/dsh-ide-code) — dsh-ide-code：一键把 DSH 主面板变成 VS Code 风格 IDE（Monaco 编辑器、文件树、Git、SSH、真实终端 + 右侧官方会话）
+- **dsh-plugin-codegraph-panel** [链接](https://github.com/jktantan/dsh-plugin-codegraph) — Session-composer status pill for @jktantan/dsh-plugin-codegraph: shows the current workspace's 图谱 index state with details and refresh/build actions. Browser half only — every number comes from the host's /dsh-plugin-codegraph/api/* routes.
+- **dsh-preset-manager** [链接](https://github.com/yinhangfeng/dsh-lab) — Sync DSH presets (prompts + skill sets) from any Git repository, and author local custom presets
+- **dsh** [链接](https://github.com/CNSeniorious000/agent-atexit) — DeepSeek Harness (DSH) plugin that runs cleanup commands when a session is archived or disposed.
+- **dsh-ai-us-stock-analysis** [链接](https://github.com/data-ai-platform/dsh-ai-us-stock-analysis) — Compare US stocks such as Alphabet (GOOGL), Nvidia (NVDA) and Apple (AAPL) using adjusted daily prices. Explore returns, volatility, maximum drawdown and a correlation heatmap in an interactive report. Requires a cloud account.
+- **dsh-desktop-pilot** [链接](https://github.com/linkpain/dsh-desktop-pilot) — Windows desktop control for DeepSeek Harness with vision models, on-screen guidance, UI Automation and supervised actions.
 
 ## 🔥 涨星最快的插件
 按「今日星数 − 昨日星数」排序（历史快照积累中）
